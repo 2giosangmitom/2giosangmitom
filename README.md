@@ -52,6 +52,10 @@ I believe good software should solve real problems, be easy to maintain, and do 
   <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Solidity-21262D?style=flat-square&logo=solidity&logoColor=CBD5E1" />
   <img src="https://img.shields.io/badge/Solidity-EAEEF2?style=flat-square&logo=solidity&logoColor=363636" alt="Solidity" />
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Lua-21262D?style=flat-square&logo=lua&logoColor=8B9DFF" />
+  <img src="https://img.shields.io/badge/Lua-EAEEF2?style=flat-square&logo=lua&logoColor=000080" alt="Lua" />
+</picture>
 
 ## GitHub Stats
 
